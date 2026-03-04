@@ -1,0 +1,121 @@
+/* PSEUDOCODE: Set basic font and background */
+body {
+    font-family: Georgia, serif;
+    /* fnacy font */
+    background-color: #f4f4f4;
+    /* nardo gray background */
+    margin: 0;
+}
+
+
+/* ============================= */
+/* NAV Bar               */
+/* ============================= */
+
+
+.simple-nav {
+    background-color: #222;
+    padding: 14px 20px;
+}
+
+
+.nav-link-item {
+    color: white;
+    text-decoration: none;
+    margin-right: 18px;
+    font-size: 16px;
+}
+
+
+.nav-link-item:hover {
+    text-decoration: underline;
+}
+
+
+/* ============================= */
+/* CONTAINER FIX                */
+/* ============================= */
+
+
+/* PSEUDOCODE: Limit the width so text doesn't stretch across whole screen*/
+.container {
+    max-width: 850px;
+    /* IMPORTANT: readable part so its ez to read */
+    margin: 30px auto;
+    /* centers content */
+    padding: 20px;
+    background-color: white;
+    /* white background part  */
+}
+
+
+/* ============================= */
+/* TITLE STYLE                */
+/* ============================= */
+
+
+.page-title {
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+
+/* ======================== */
+/* ESSAY FORMATTING (On board in class) */
+/* ========================*/
+
+
+#essay p {
+    text-align: left;
+    text-indent: 30px;
+    /* paragraph indent */
+    line-height: 1.6;
+    /* makes it easier to read */
+    font-size: 18px;
+}
+
+
+/* Add spacing between paragraphs */
+#essay p {
+    margin-bottom: 18px;
+}
+
+
+/* ======================== */
+/* FOOTER - for any of the colors just go to this website - HTML COLOR Shades             */
+/* ======================= */
+
+
+.simple-footer {
+    margin-top: 40px;
+    padding-top: 15px;
+    border-top: 1px solid #ccc;
+    font-size: 14px;
+    color: #666;
+}
+
+
+/* ============================= */
+/* IMAGES (for other pages)     */
+/* ============================= */
+
+
+.my-img {
+    width: 100%;
+    height: auto;
+    margin-top: 15px;
+    border-radius: 6px;
+}
+
+
+/* ============================= */
+/* QUOTE BOX (Reflection section) use the hmntl color shader for tge colors   */
+/* ============================= */
+
+
+.quote-box {
+    background-color: #cfcfcf;
+    padding: 15px;
+    border-left: 5px solid #555;
+    margin-top: 20px;
+}
